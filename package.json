@@ -1,6 +1,6 @@
 {
   "name": "lines-intersection",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Calculate intersection of two lines",
   "main": "index.js",
   "scripts": {
