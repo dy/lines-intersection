@@ -8,8 +8,8 @@ module.exports = function intersect (x1, y1, x2, y2, x3, y3, x4, y4) {
     y3 = x2[1]
     x2 = y1[0]
     y2 = y1[1]
-    x1 = x1[0]
     y1 = x1[1]
+    x1 = x1[0]
   }
   else if (arguments.length === 2) {
     y4 = y1[3]
